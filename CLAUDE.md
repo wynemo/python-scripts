@@ -25,8 +25,8 @@ A comprehensive demonstration script showing:
 
 Execute individual Python scripts directly:
 ```bash
-python contextvar_example.py
-python contextexecutor.py
+uv run contextvar_example.py
+uv run contextexecutor.py
 ```
 
 ### Language
